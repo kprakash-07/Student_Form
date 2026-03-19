@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="studentform.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div class="records">
+        <div class="heading">
+            <h1>Student Form</h1>
+        </div>
+        <div class="register">
+            <table style="width:90%;" id="student-details-table">
+                <tr>
+                    <th>Name:</th>
+                    <td><input type="text" id="name_input" placeholder="Enter Name"></td>
+                </tr>
+                <tr>
+                    <th>Age:</th>
+                    <td><input type="number" id="age_input" placeholder="Enter Age"></td>
+                </tr>
+                <tr>
+                    <th>Gender:</th>
+                    <td>
+                        <input type="radio" id="male_value"  name="Gender">Male
+                        <input type="radio" id="female_value" name="Gender">Female 
+                    </td>
+                </tr>
+                <tr>
+                    <th>Course:</th>    
+                    <td>
+                        <select id="selection_value">
+                            <option>Javascript</option>
+                            <option>HTML</option>
+                            <option>CSS</option>
+                            <option>UI UX Design</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <th>E-Mail</th>
+                    <td><input type="email" id="email_value" placeholder="example@gmail.com"></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <button onclick="save()">Save</button> 
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="database">
+            <table id="student-details-store-table">
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Course</th>
+                    <th>Email</th>
+                    <th>Action</th>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
